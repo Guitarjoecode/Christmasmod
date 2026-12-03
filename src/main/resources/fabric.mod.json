@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "christmasmod",
+	"version": "${version}",
+	"name": "Christmasmod",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Guitarjoe"
+	],
+	"contact": {
+		"homepage": "https://github.com/Guitarjoecode",
+		"sources": "https://github.com/Guitarjoecode"
+	},
+	"license": "MIT",
+	"icon": "assets/christmasmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.guitarjoe.christmasmod.Christmasmod"
+		],
+		"client": [
+			"net.guitarjoe.christmasmod.client.ChristmasmodClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
