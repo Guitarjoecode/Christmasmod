@@ -1,9 +1,18 @@
 # Christmasmod
 
-## Setup
+A mod that adds Santa Claus and presents to the game
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## Features
 
-## License
+* **Santa Claus:** A new entity that drops a random item on the ground every minute.
+* **Present:** A decorative block entity featuring a 9-slot inventory.
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+## Info
+
+Minecraft version: 26.1.x
+
+* Currently, Santa Claus and Presents can only be spawned using /summon or /setblock, though natural spawning is planned for future updates.
+
+## Contribute
+
+Feel free to open an issue for bugs or feature requests!
